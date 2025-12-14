@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>GTG Home Page</title>
+      <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+      <link rel="stylesheet" href="./css/style.css">
+   </head>
+   <body>
+      <header class="hero-section">
+         <nav class="navbar">
+            <div class="logo">GTG</div>
+            <div class="nav-menu" id="nav-menu">
+               <ul class="nav-links">
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">Shop <span class="arrow">&#x2304;</span></a></li>
+                  <li><a href="#">Fragrances</a></li>
+                  <li><a href="#">About Us</a></li>
+                  <li><a href="#">Blog</a></li>
+                  <li><a href="#">Contact</a></li>
+               </ul>
+               <div class="nav-actions">
+                  <a href="#" class="search-icon">
+                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8" style="color: #032E15;"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65" style="color: #032E15;"></line>
+                     </svg>
+                  </a>
+                  <a href="#" class="btn-primary">Shop Now</a>
+               </div>
+            </div>
+            <div class="hamburger" id="hamburger">
+               <span class="bar"></span>
+               <span class="bar"></span>
+               <span class="bar"></span>
+            </div>
+         </nav>
+         <div class="container">
+            <div class="hero-content">
+               <div class="badge">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="badge-icon">
+                     <circle cx="12" cy="8" r="7"></circle>
+                     <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                  </svg>
+                  Awarded the best perfume in the world
+               </div>
+               <h1>Live your best life.</h1>
+               <div class="stats-row">
+                  <div class="stat-box">
+                     <h2>10x</h2>
+                     <p>power</p>
+                  </div>
+                  <div class="stat-box">
+                     <h2>9</h2>
+                     <p>ingredients</p>
+                  </div>
+                  <div class="stat-box">
+                     <h2>20K+</h2>
+                     <p>happy customers</p>
+                  </div>
+               </div>
+               <a href="#" class="btn-primary">Shop Now</a>
+            </div>
+         </div>
+      </header>
+      <div class="p-container">
+         <div class="p-left-col">
+            <div class="p-carousel-wrap">
+               <button class="p-arrow p-left" onclick="slide(-1)"><i class="fa-solid fa-arrow-left"></i></button>
+               <img id="mainImg" src="./assets/perfume-purpule.png" alt="Product View" class="blank-img">
+               <button class="p-arrow p-right" onclick="slide(1)"><i class="fa-solid fa-arrow-right"></i></button>
+               <div class="p-dots" id="dotsWrap">
+                  <div class="p-dot active" onclick="jumpTo(0)"></div>
+                  <div class="p-dot" onclick="jumpTo(1)"></div>
+                  <div class="p-dot" onclick="jumpTo(2)"></div>
+                  <div class="p-dot" onclick="jumpTo(3)"></div>
+               </div>
+            </div>
+            <div class="p-grid-thumbs">
+               <div class="p-grid-item active" onclick="jumpTo(0)"><img src="./assets/cor-per-1.png" class="blank-img"></div>
+               <div class="p-grid-item" onclick="jumpTo(1)"><img src="./assets/cor-per-2.png" class="blank-img"></div>
+               <div class="p-grid-item" onclick="jumpTo(2)"><img src="./assets/cor-per-3.png" class="blank-img"></div>
+               <div class="p-grid-item" onclick="jumpTo(3)"><img src="./assets/cor-per-4.png" class="blank-img"></div>
+            </div>
+         </div>
+         <div class="p-details">
+            <h1 class="p-title">GTG Perfumes</h1>
+            <div class="p-rating">
+               <span class="p-stars">
+               <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+               </span>
+               <span class="p-review-text">4.7 (999+ reviews)</span>
+            </div>
+            <p class="p-desc">
+               Experience the timeless allure backed by modern artistry, captured in every bottle of our fragrance. Crafted for those who seek to elevate their essence with purpose and sophistication.
+            </p>
+            <div class="p-form">
+               <div class="p-option active" id="opt-single" onclick="selectPlan('single')">
+                  <div class="p-badge">Most Popular</div>
+                  <div class="p-opt-header">
+                     <div class="p-radio-group">
+                        <div class="p-radio-circle"></div>
+                        <span class="p-plan-title">Single Subscription</span>
+                     </div>
+                     <div class="p-price-group">
+                        <span class="p-now">$99.99</span>
+                        <span class="p-was">$146</span>
+                     </div>
+                  </div>
+                  <div class="p-separator"></div>
+                  <div class="p-opt-body">
+                     <span class="p-label">Choose a Fragrance</span>
+                     <div class="p-frag-grid">
+                        <label class="p-item">
+                           <div class="p-item-box">
+                              <div class="p-tag">BEST-SELLER</div>
+                              <div class="p-rad-row">
+                                 <input type="radio" name="scent_single" value="Original" checked onchange="refreshBtn()">
+                                 <span class="p-name">Original</span>
+                              </div>
+                              <img src="./assets/singlesub-img1.png" class="blank-img p-f-img">
+                           </div>
+                        </label>
+                        <label class="p-item">
+                           <div class="p-item-box">
+                              <div class="p-rad-row">
+                                 <input type="radio" name="scent_single" value="Lily" onchange="refreshBtn()">
+                                 <span class="p-name">Lily</span>
+                              </div>
+                              <img src="./assets/singlesub-img2.png" class="blank-img p-f-img">
+                           </div>
+                        </label>
+                        <label class="p-item">
+                           <div class="p-item-box">
+                              <div class="p-rad-row">
+                                 <input type="radio" name="scent_single" value="Rose" onchange="refreshBtn()">
+                                 <span class="p-name">Rose</span>
+                              </div>
+                              <img src="./assets/singlesub-img3.png" class="blank-img p-f-img">
+                           </div>
+                        </label>
+                     </div>
+                     <div class="p-included">
+                        <p class="p-label">What’s Included:</p>
+                        <div class="p-inc-row">
+                           <div class="p-inc-card">
+                              <span class="p-inc-title">Every 30 Days</span>
+                              <img src="./assets/singlesub-img1.png" class="blank-img p-inc-main-img">
+                           </div>
+                           <div class="p-inc-card">
+                              <span class="p-inc-title">One Time <strong>(Free)</strong></span>
+                              <div class="p-inc-group">
+                                 <img src="./assets/singlesub-img1.png" class="blank-img p-mini-img">
+                                 <img src="./assets/singlesub-img2.png" class="blank-img p-mini-img">
+                                 <img src="./assets/singlesub-img3.png" class="blank-img p-mini-img">
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="p-option" id="opt-double" onclick="selectPlan('double')">
+                  <div class="p-opt-header">
+                     <div class="p-radio-group">
+                        <div class="p-radio-circle"></div>
+                        <span class="p-plan-title">Double Subscription</span>
+                     </div>
+                     <div class="p-price-group">
+                        <span class="p-now">$169.99</span>
+                        <span class="p-was">$146</span>
+                     </div>
+                  </div>
+                  <div class="p-separator"></div>
+                  <div class="p-opt-body">
+                     <span class="p-label">Choose Fragrance 1</span>
+                     <div class="p-frag-grid">
+                        <label class="p-item">
+                           <div class="p-item-box">
+                              <div class="p-tag">BEST-SELLER</div>
+                              <div class="p-rad-row">
+                                 <input type="radio" name="scent_d1" value="Original" checked onchange="refreshBtn()">
+                                 <span class="p-name">Original</span>
+                              </div>
+                              <img src="./assets/singlesub-img1.png" class="blank-img p-f-img">
+                           </div>
+                        </label>
+                        <label class="p-item">
+                           <div class="p-item-box">
+                              <div class="p-rad-row">
+                                 <input type="radio" name="scent_d1" value="Lily" onchange="refreshBtn()">
+                                 <span class="p-name">Lily</span>
+                              </div>
+                              <img src="./assets/singlesub-img2.png" class="blank-img p-f-img">
+                           </div>
+                        </label>
+                        <label class="p-item">
+                           <div class="p-item-box">
+                              <div class="p-rad-row">
+                                 <input type="radio" name="scent_d1" value="Rose" onchange="refreshBtn()">
+                                 <span class="p-name">Rose</span>
+                              </div>
+                              <img src="./assets/singlesub-img3.png" class="blank-img p-f-img">
+                           </div>
+                        </label>
+                     </div>
+                     <span class="p-label mt-10">Choose Fragrance 2</span>
+                     <div class="p-frag-grid">
+                        <label class="p-item">
+                           <div class="p-item-box">
+                              <div class="p-tag">BEST-SELLER</div>
+                              <div class="p-rad-row">
+                                 <input type="radio" name="scent_d2" value="Original" onchange="refreshBtn()">
+                                 <span class="p-name">Original</span>
+                              </div>
+                              <img src="./assets/singlesub-img1.png" class="blank-img p-f-img">
+                           </div>
+                        </label>
+                        <label class="p-item">
+                           <div class="p-item-box">
+                              <div class="p-rad-row">
+                                 <input type="radio" name="scent_d2" value="Lily" checked onchange="refreshBtn()">
+                                 <span class="p-name">Lily</span>
+                              </div>
+                              <img src="./assets/singlesub-img2.png" class="blank-img p-f-img">
+                           </div>
+                        </label>
+                        <label class="p-item">
+                           <div class="p-item-box">
+                              <div class="p-rad-row">
+                                 <input type="radio" name="scent_d2" value="Rose" onchange="refreshBtn()">
+                                 <span class="p-name">Rose</span>
+                              </div>
+                              <img src="./assets/singlesub-img3.png" class="blank-img p-f-img">
+                           </div>
+                        </label>
+                     </div>
+                     <div class="p-included">
+                        <p class="p-label">What’s Included:</p>
+                        <div class="p-inc-row">
+                           <div class="p-inc-card">
+                              <span class="p-inc-title">Every 30 Days</span>
+                              <img src="./assets/singlesub-img1.png" class="blank-img p-inc-main-img">
+                           </div>
+                           <div class="p-inc-card">
+                              <span class="p-inc-title">One Time <strong>(Free)</strong></span>
+                              <div class="p-inc-group">
+                                 <img src="./assets/singlesub-img1.png" class="blank-img p-mini-img">
+                                 <img src="./assets/singlesub-img2.png" class="blank-img p-mini-img">
+                                 <img src="./assets/singlesub-img3.png" class="blank-img p-mini-img">
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="p-trust">
+                  <p><i class="fa-solid fa-circle-check"></i> 1 Bottle Shipped Monthly</p>
+                  <p><i class="fa-solid fa-circle-check"></i> <strong>Free</strong> Sampler For Original, Lily And Rose Fragrances</p>
+                  <p><i class="fa-solid fa-circle-check"></i> <strong>50% OFF Shipping</strong></p>
+                  <p><i class="fa-solid fa-circle-check"></i> Pause Or Cancel Anytime After 3 Months Minimum</p>
+                  <p><i class="fa-solid fa-circle-check"></i> 28 Day Money Back Guarantee*</p>
+               </div>
+               <a href="#" class="p-btn" id="cartBtn">Add to Cart</a>
+            </div>
+         </div>
+      </div>
+      <section class="oc-section-wrapper">
+         <div class="oc-grid-layout">
+            <div class="oc-info-module">
+               <h2 class="oc-headline">Our Collection</h2>
+               <div class="oc-list-container">
+                  <div class="oc-list-entry is-expanded">
+                     <button class="oc-entry-header">
+                     <span>Signature Scents</span>
+                     <span class="oc-state-icon"></span>
+                     </button>
+                     <div class="oc-entry-content" style="max-height: 200px;">
+                        <div class="oc-content-inner">
+                           <br>
+                           Discover our curated line of signature perfumes, designed to become your daily companion.
+                        </div>
+                     </div>
+                  </div>
+                  <div class="oc-list-entry">
+                     <button class="oc-entry-header">
+                     <span>Signature Scents</span>
+                     <span class="oc-state-icon"></span>
+                     </button>
+                     <div class="oc-entry-content">
+                        <div class="oc-content-inner">
+                           <br>
+                           Discover our curated line of signature perfumes, designed to become your daily companion.
+                        </div>
+                     </div>
+                  </div>
+                  <div class="oc-list-entry">
+                     <button class="oc-entry-header">
+                     <span>Signature Scents</span>
+                     <span class="oc-state-icon"></span>
+                     </button>
+                     <div class="oc-entry-content">
+                        <div class="oc-content-inner">
+                           <br>
+                           Discover our curated line of signature perfumes, designed to become your daily companion.
+                        </div>
+                     </div>
+                  </div>
+                  <div class="oc-list-entry">
+                     <button class="oc-entry-header">
+                     <span>Signature Scents</span>
+                     <span class="oc-state-icon"></span>
+                     </button>
+                     <div class="oc-entry-content">
+                        <div class="oc-content-inner">
+                           <br>
+                           Discover our curated line of signature perfumes, designed to become your daily companion.
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="oc-visual-anchor">
+               <img src="./assets/our-colloection.png" alt="Perfume Collection" class="oc-visual-img">
+            </div>
+         </div>
+      </section>
+      <section id="metrics-display" class="metrics-display-section">
+         <div class="metrics-container">
+            <div class="metric-card">
+               <div class="metric-number-wrapper">
+                  <span class="metric-count" data-target="84">0</span>
+                  <span class="metric-symbol">%</span>
+               </div>
+               <p class="metric-text">
+                  Lorem ipsum dolor sit amet,<br> consectetur adipiscing elit
+               </p>
+            </div>
+            <div class="metric-card">
+               <div class="metric-number-wrapper">
+                  <span class="metric-count" data-target="78">0</span>
+                  <span class="metric-symbol">%</span>
+               </div>
+               <p class="metric-text">
+                  Lorem ipsum dolor sit amet,<br> consectetur adipiscing elit
+               </p>
+            </div>
+            <div class="metric-card">
+               <div class="metric-number-wrapper">
+                  <span class="metric-count" data-target="89">0</span>
+                  <span class="metric-symbol">%</span>
+               </div>
+               <p class="metric-text">
+                  Lorem ipsum dolor sit amet,<br> consectetur adipiscing elit
+               </p>
+            </div>
+            <div class="metric-card">
+               <div class="metric-number-wrapper">
+                  <span class="metric-count" data-target="90">0</span>
+                  <span class="metric-symbol">%</span>
+               </div>
+               <p class="metric-text">
+                  Lorem ipsum dolor sit amet,<br> consectetur adipiscing elit
+               </p>
+            </div>
+         </div>
+      </section>
+      <section class="comparison-section">
+         <div class="section-divider">---</div>
+         <h2 class="section-title">Why GTG is the #1 Choice</h2>
+         <div class="comparison-table-container">
+            <table class="comparison-table">
+               <thead>
+                  <tr>
+                     <th class="row1-heading">Qualities</th>
+                     <th>
+                        <img src="./assets/table-img-1.png" alt="GTG" class="product-img">
+                        <span class="product-name">GTG</span>
+                     </th>
+                     <th>
+                        <img src="./assets/table-img-2.png" alt="Arose" class="product-img">
+                        <span class="product-name">Arose</span>
+                     </th>
+                     <th>
+                        <img src="./assets/table-img-3.png" alt="Bella" class="product-img">
+                        <span class="product-name">Bella</span>
+                     </th>
+                     <th>
+                        <img src="./assets/table-img-4.png" alt="Daisies" class="product-img">
+                        <span class="product-name">Daisies</span>
+                     </th>
+                  </tr>
+               </thead>
+               <tbody>
+                  <tr>
+                     <td>Potency Concentration</td>
+                     <td>10x</td>
+                     <td>1x</td>
+                     <td>1x</td>
+                     <td>10x</td>
+                  </tr>
+                  <tr>
+                     <td>Longevity</td>
+                     <td>
+                        <div class="icon-check-solid">
+                           <svg class="icon-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M18 6L6 18M6 6l12 12"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M18 6L6 18M6 6l12 12"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M5 13l4 4L19 7"></path>
+                           </svg>
+                        </div>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td>Sillage</td>
+                     <td>
+                        <div class="icon-check-solid">
+                           <svg class="icon-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M18 6L6 18M6 6l12 12"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M18 6L6 18M6 6l12 12"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M18 6L6 18M6 6l12 12"></path>
+                           </svg>
+                        </div>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td>Bottle Design Score</td>
+                     <td>9</td>
+                     <td>5</td>
+                     <td>6</td>
+                     <td>2</td>
+                  </tr>
+                  <tr>
+                     <td>Blend and Harmony</td>
+                     <td>
+                        <div class="icon-check-solid">
+                           <svg class="icon-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M18 6L6 18M6 6l12 12"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M18 6L6 18M6 6l12 12"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M18 6L6 18M6 6l12 12"></path>
+                           </svg>
+                        </div>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td>Skin Compatibility</td>
+                     <td>
+                        <div class="icon-check-solid">
+                           <svg class="icon-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M18 6L6 18M6 6l12 12"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M18 6L6 18M6 6l12 12"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M18 6L6 18M6 6l12 12"></path>
+                           </svg>
+                        </div>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td>Scent Profile</td>
+                     <td>
+                        <div class="icon-check-solid">
+                           <svg class="icon-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M5 13l4 4L19 7"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M18 6L6 18M6 6l12 12"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M18 6L6 18M6 6l12 12"></path>
+                           </svg>
+                        </div>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td>Price vs. Quality</td>
+                     <td>
+                        <div class="icon-check-solid">
+                           <svg class="icon-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M5 13l4 4L19 7"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M18 6L6 18M6 6l12 12"></path>
+                           </svg>
+                        </div>
+                     </td>
+                     <td>
+                        <div class="icon-hollow">
+                           <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <path d="M5 13l4 4L19 7"></path>
+                           </svg>
+                        </div>
+                     </td>
+                  </tr>
+               </tbody>
+            </table>
+         </div>
+         <div class="cta-container">
+            <a href="#" class="cta-btn">Try It Risk-Free</a>
+         </div>
+      </section>
+      <footer class="gtg-footer">
+         <div class="footer-container">
+            <div class="footer-logo-section">
+               <h2 class="footer-logo">GTG</h2>
+            </div>
+            <div class="footer-content">
+               <div class="footer-col">
+                  <ul>
+                     <li><a href="#">Home</a></li>
+                     <li><a href="#">Shop</a></li>
+                     <li><a href="#">Fragrances</a></li>
+                  </ul>
+               </div>
+               <div class="footer-col">
+                  <ul>
+                     <li><a href="#">About Us</a></li>
+                     <li><a href="#">Blog</a></li>
+                     <li><a href="#">Contact</a></li>
+                  </ul>
+               </div>
+               <div class="footer-col social-col">
+                  <ul>
+                     <li><a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i> Facebook</a></li>
+                     <li><a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+                     <li><a href="https://x.com/"><i class="fa-brands fa-x-twitter"></i> X</a></li>
+                  </ul>
+               </div>
+               <div class="footer-col newsletter-col">
+                  <h3>Join our newsletter to stay up to date on features and releases.</h3>
+                  <form class="newsletter-form">
+                     <input type="email" placeholder="Enter your email" required>
+                     <button type="submit">Subscribe</button>
+                  </form>
+                  <p class="disclaimer">
+                     By subscribing you agree to with our <a href="#">Privacy Policy</a> and provide consent to receive updates from our company.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <script src="./js/main.js"></script>
+      <script src="./js/gtg-prfume-main.js"></script>
+      <script src="./js/our-collection.js"></script>
+      <script src="./js/metrics.js"></script>
+   </body>
+</html>
